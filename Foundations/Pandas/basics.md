@@ -29,4 +29,6 @@ Learn in this sequence:
 - this notebook till stage4(filtering): https://www.kaggle.com/code/abdo12qasim/pandas1
 - related to stage4: https://www.kaggle.com/code/abdo12qasim/pandas2
 - For stage5: https://www.kaggle.com/code/abdo12qasim/pandas3
+- For stage6: https://www.kaggle.com/code/abdo12qasim/pandas4
+- 
 
