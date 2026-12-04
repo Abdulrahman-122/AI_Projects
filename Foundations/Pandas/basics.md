@@ -31,5 +31,4 @@ Learn in this sequence:
 - For stage5: https://www.kaggle.com/code/abdo12qasim/pandas3
 - For stage6: https://www.kaggle.com/code/abdo12qasim/pandas4
 - For stage7: https://www.kaggle.com/code/abdo12qasim/pandas5
-- 
-
+- For stage8: https://www.kaggle.com/code/abdo12qasim/pandas6
