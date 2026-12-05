@@ -27,10 +27,11 @@ Learn in this sequence:
 #Notes
 
 - this notebook till stage4(filtering): https://www.kaggle.com/code/abdo12qasim/pandas1
-- related to stage4: https://www.kaggle.com/code/abdo12qasim/pandas2
+- For stage4: https://www.kaggle.com/code/abdo12qasim/pandas2
 - For stage5: https://www.kaggle.com/code/abdo12qasim/pandas3
 - For stage6: https://www.kaggle.com/code/abdo12qasim/pandas4
 - For stage7: https://www.kaggle.com/code/abdo12qasim/pandas5
 - For stage8: https://www.kaggle.com/code/abdo12qasim/pandas6
 - For stage9: https://www.kaggle.com/code/abdo12qasim/pandas7
-
+- For stage10: https://www.kaggle.com/code/abdo12qasim/pandas8-0
+- Final Project: 
