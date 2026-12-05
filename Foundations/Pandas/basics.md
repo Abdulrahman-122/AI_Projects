@@ -34,4 +34,4 @@ Learn in this sequence:
 - For stage8: https://www.kaggle.com/code/abdo12qasim/pandas6
 - For stage9: https://www.kaggle.com/code/abdo12qasim/pandas7
 - For stage10: https://www.kaggle.com/code/abdo12qasim/pandas8-0
-- Final Project: 
+- Final Project: https://www.kaggle.com/code/abdo12qasim/final-pandas-project
