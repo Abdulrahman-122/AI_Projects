@@ -14,8 +14,7 @@
     
 7. Time-series plots.
 
-- notes:
-- 
+
 # then this project and you will be good with it later when you build many projects
 
 - Security Analytics Dashboard**
@@ -33,3 +32,4 @@
   6. Identify suspicious patterns.
       
 - notes: 
+- kaggle: https://www.kaggle.com/code/abdo12qasim/visualization
