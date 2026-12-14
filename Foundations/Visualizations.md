@@ -1,4 +1,5 @@
 # Do these steps in sequence
+
 1. Histograms.
     
 2. Scatter plots.
@@ -12,6 +13,7 @@
 6. Class distribution visualization.
     
 7. Time-series plots.
+
 - notes:
 - 
 # then this project and you will be good with it later when you build many projects
