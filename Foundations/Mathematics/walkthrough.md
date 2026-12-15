@@ -24,3 +24,5 @@ Implement:
 
 Deliverable: `ml-math-playground`.
 - kaggle: https://www.kaggle.com/code/abdo12qasim/mathematics
+- or: https://www.kaggle.com/code/abdo12qasim/mathematics-in-general
+
